@@ -9,21 +9,24 @@ locales:
 appEnvironment: dev
 devGuard:
   envKey: TUTO_BASE_ENV
-  appHostPattern: ""
+  appHostPattern: "^taganas2002\\.github\\.io$"
 apiPattern: /api/
 safeEmail: "@example\\.com$"
 signedOutPattern: /login
-voice: {}
+voice: { project: ondaclipapp }
 agent:
   harness: agy
 cloud:
-  appUrl: null
+  appUrl: https://taganas2002.github.io/portfolio
+  project: ondaclipapp
 publish:
-  targets: {}
+  targets: { dev: gs://ondaclipapp-ondaclip-cloud/test }
 freshness:
-  manifest: null
+  manifest: gs://ondaclipapp-ondaclip-cloud/test/manifest.json
 products:
   app:
     name: Test
     tutorials: tutorials
     publication: publication.yaml
+signIn: none
+homePath: /https://taganas2002.github.io/portfolio/
